@@ -1,0 +1,13 @@
+{
+  "type": "card",
+  "allow_prod": false,
+  "notes": "Prod (192.168.178.200) gets this card via HACS; deploy only to test.",
+  "build": [{
+    "dir": "frontend",
+    "commands": ["npm ci", "npm run build"],
+    "output": "dist",
+    "copy_back": ["frontend/dist"]
+  }],
+  "files": [{ "src": "frontend/dist/calendar-stats-card.js", "dst": "/config/www/calendar-stats/calendar-stats-card.js" }],
+  "resource_url": "/local/calendar-stats/calendar-stats-card.js"
+}
