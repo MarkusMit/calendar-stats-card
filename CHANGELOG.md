@@ -11,6 +11,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.9.1] - 2026-12-20
+
+### Changed
+
+- Updated build and test dependencies: Rollup 4.71.0 and its plugins, ESLint 10.17.0, typescript-eslint 8.75.0, Vitest 5.1.2, happy-dom 21.0.4, custom-card-helpers 2.2.1, tslib 2.9.1, and `actions/setup-node` v7.2.0.
+- happy-dom 21.0.4, terser 5.51.4 and serialize-javascript 7.1.5 fix known vulnerabilities in the build and test tooling.
+- Held back: typescript-eslint 8.76.0 and Rollup 4.71.1 (published less than 7 days ago), Rollup 5 (major, less than 7 days old) and TypeScript 7 (breaks the ESLint and Rollup TypeScript plugins).
+
 ## [0.9.0] - 2026-10-04
 
 ### Added
@@ -224,7 +232,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Threshold coloring is no longer applied to a cumulative row's total column; the total uses the static color only.
 - Table text can now be selected (for copying) in the macOS Home Assistant app by adding `-webkit-user-select` for WKWebView.
 
-[Unreleased]: https://github.com/MarkusMit/calendar-stats-card/compare/v0.9.0...HEAD
+[Unreleased]: https://github.com/MarkusMit/calendar-stats-card/compare/v0.9.1...HEAD
+[0.9.1]: https://github.com/MarkusMit/calendar-stats-card/compare/v0.9.0...v0.9.1
 [0.9.0]: https://github.com/MarkusMit/calendar-stats-card/compare/v0.8.2...v0.9.0
 [0.8.2]: https://github.com/MarkusMit/calendar-stats-card/compare/v0.8.1...v0.8.2
 [0.8.1]: https://github.com/MarkusMit/calendar-stats-card/compare/v0.8.0...v0.8.1
